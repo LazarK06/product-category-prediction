@@ -63,3 +63,17 @@ Na ovom skupu Linear SVM je postigao accuracy **0,9907**, macro-F1 **0,9902** i 
 ## Napomene
 
 Za reprodukciju koristite verzije biblioteka navedene u `requirements.txt`. Pickle fajlovi treba da se učitavaju samo iz pouzdanog izvora.
+
+
+## Notebook sa sačuvanim rezultatima
+
+Za pregled rezultata otvorite `product_category_analysis_executed.ipynb`. Sadrži izlaze sa analizom, poređenjem modela, klasifikacionim izveštajem i matricama zabune.
+
+Da ponovite analizu, iz korena projekta pokrenite:
+
+```bash
+pip install -r requirements.txt
+jupyter notebook product_category_analysis_executed.ipynb
+```
+
+U Jupyter-u izaberite **Kernel → Restart & Run All**.
