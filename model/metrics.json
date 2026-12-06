@@ -1,0 +1,182 @@
+{
+  "selected_model": "Linear SVM",
+  "selection_metric": "macro_f1",
+  "dataset_rows_used": 35096,
+  "excluded_rows": 215,
+  "classes": [
+    "CPUs",
+    "Digital Cameras",
+    "Dishwashers",
+    "Freezers",
+    "Fridge Freezers",
+    "Fridges",
+    "Microwaves",
+    "Mobile Phones",
+    "TVs",
+    "Washing Machines"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.9853276353276353,
+      "macro_f1": 0.9851577765461513,
+      "weighted_f1": 0.9853329808457381,
+      "report": {
+        "CPUs": {
+          "precision": 1.0,
+          "recall": 0.9947780678851175,
+          "f1-score": 0.9973821989528796,
+          "support": 766.0
+        },
+        "Digital Cameras": {
+          "precision": 0.9944341372912802,
+          "recall": 0.9962825278810409,
+          "f1-score": 0.9953574744661096,
+          "support": 538.0
+        },
+        "Dishwashers": {
+          "precision": 0.9868035190615836,
+          "recall": 0.9882525697503671,
+          "f1-score": 0.987527512839325,
+          "support": 681.0
+        },
+        "Freezers": {
+          "precision": 0.968609865470852,
+          "recall": 0.9818181818181818,
+          "f1-score": 0.9751693002257337,
+          "support": 440.0
+        },
+        "Fridge Freezers": {
+          "precision": 0.9870967741935484,
+          "recall": 0.9789762340036563,
+          "f1-score": 0.9830197338228546,
+          "support": 1094.0
+        },
+        "Fridges": {
+          "precision": 0.957983193277311,
+          "recall": 0.9606741573033708,
+          "f1-score": 0.9593267882187938,
+          "support": 712.0
+        },
+        "Microwaves": {
+          "precision": 0.9870689655172413,
+          "recall": 0.9828326180257511,
+          "f1-score": 0.9849462365591398,
+          "support": 466.0
+        },
+        "Mobile Phones": {
+          "precision": 0.9889705882352942,
+          "recall": 0.9938423645320197,
+          "f1-score": 0.9914004914004914,
+          "support": 812.0
+        },
+        "TVs": {
+          "precision": 0.9915611814345991,
+          "recall": 0.9957627118644068,
+          "f1-score": 0.9936575052854123,
+          "support": 708.0
+        },
+        "Washing Machines": {
+          "precision": 0.9850187265917603,
+          "recall": 0.9825653798256538,
+          "f1-score": 0.983790523690773,
+          "support": 803.0
+        },
+        "accuracy": 0.9853276353276353,
+        "macro avg": {
+          "precision": 0.9847546951073471,
+          "recall": 0.9855784812889568,
+          "f1-score": 0.9851577765461513,
+          "support": 7020.0
+        },
+        "weighted avg": {
+          "precision": 0.9853545038773479,
+          "recall": 0.9853276353276353,
+          "f1-score": 0.9853329808457381,
+          "support": 7020.0
+        }
+      }
+    },
+    "Linear SVM": {
+      "accuracy": 0.9907407407407407,
+      "macro_f1": 0.9902436468232608,
+      "weighted_f1": 0.9907366748635297,
+      "report": {
+        "CPUs": {
+          "precision": 1.0,
+          "recall": 0.9973890339425587,
+          "f1-score": 0.9986928104575163,
+          "support": 766.0
+        },
+        "Digital Cameras": {
+          "precision": 1.0,
+          "recall": 0.9962825278810409,
+          "f1-score": 0.9981378026070763,
+          "support": 538.0
+        },
+        "Dishwashers": {
+          "precision": 0.9912023460410557,
+          "recall": 0.9926578560939795,
+          "f1-score": 0.991929567131328,
+          "support": 681.0
+        },
+        "Freezers": {
+          "precision": 0.9707865168539326,
+          "recall": 0.9818181818181818,
+          "f1-score": 0.976271186440678,
+          "support": 440.0
+        },
+        "Fridge Freezers": {
+          "precision": 0.9890510948905109,
+          "recall": 0.9908592321755028,
+          "f1-score": 0.9899543378995433,
+          "support": 1094.0
+        },
+        "Fridges": {
+          "precision": 0.9829059829059829,
+          "recall": 0.9691011235955056,
+          "f1-score": 0.9759547383309759,
+          "support": 712.0
+        },
+        "Microwaves": {
+          "precision": 0.9871794871794872,
+          "recall": 0.9914163090128756,
+          "f1-score": 0.9892933618843683,
+          "support": 466.0
+        },
+        "Mobile Phones": {
+          "precision": 0.995085995085995,
+          "recall": 0.9975369458128078,
+          "f1-score": 0.996309963099631,
+          "support": 812.0
+        },
+        "TVs": {
+          "precision": 0.995768688293371,
+          "recall": 0.9971751412429378,
+          "f1-score": 0.9964714184897672,
+          "support": 708.0
+        },
+        "Washing Machines": {
+          "precision": 0.9888059701492538,
+          "recall": 0.9900373599003736,
+          "f1-score": 0.9894212818917237,
+          "support": 803.0
+        },
+        "accuracy": 0.9907407407407407,
+        "macro avg": {
+          "precision": 0.990078608139959,
+          "recall": 0.9904273711475764,
+          "f1-score": 0.9902436468232608,
+          "support": 7020.0
+        },
+        "weighted avg": {
+          "precision": 0.99074882009772,
+          "recall": 0.9907407407407407,
+          "f1-score": 0.9907366748635297,
+          "support": 7020.0
+        }
+      }
+    }
+  }
+}
